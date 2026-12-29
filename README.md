@@ -70,9 +70,9 @@ Check out my [personal site](https://mtavaresozaki.com.br) for more.
 **Latest films** 🎬
 
 <!-- LETTERBOXD:START -->
+- [Ant-Man and the Wasp: Quantumania, 2023 - ★★★](https://letterboxd.com/mauricioozaki/film/ant-man-and-the-wasp-quantumania/)
+- [Black Panther: Wakanda Forever, 2022 - ★★★](https://letterboxd.com/mauricioozaki/film/black-panther-wakanda-forever/)
 - [Amadeus, 1984 - ★★★★★](https://letterboxd.com/mauricioozaki/film/amadeus/)
-- [Meet Joe Black, 1998 - ★★★½](https://letterboxd.com/mauricioozaki/film/meet-joe-black/)
-- [Past Lives, 2023 - ★★★★](https://letterboxd.com/mauricioozaki/film/past-lives/)
 <!-- LETTERBOXD:END -->
 
 ---
